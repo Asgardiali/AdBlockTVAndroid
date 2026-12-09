@@ -1,0 +1,22 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'tr.reklamsiz.tube'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId 'tr.reklamsiz.tube'
+        minSdk 21          // Android 5.0+ (eski Çin yapımı TV'ler dahil)
+        targetSdk 34
+        versionCode 1
+        versionName '0.1.0'
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+}
+// Bilerek hiçbir harici kütüphane yok: derleme hatası ihtimali en aza insin.
